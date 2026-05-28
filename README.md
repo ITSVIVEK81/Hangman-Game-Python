@@ -24,4 +24,4 @@ python hangman_game.py
 Game runs in terminal/command prompt.
 ## Screenshot
 
-![Output](hangman_output.png)
+![Output](hangman_output.png.png)
